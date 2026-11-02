@@ -27,6 +27,7 @@ the same architecture: no manager database, no AI matching, no Supabase.
 | Pão de Açúcar | GPA / Linx API | PDP HTML `"ean"` | 13,888 | 99.3% | 9 min (+5 enrichment) |
 | Rossi | VipCommerce | inline `codigo_barras` | 13,283 | 94.1% | 9 min |
 | Sam's Club | VTEX | inline `ean` | 4,170 | 99.8% | 7 min |
+| Casa Santa Luzia | VTEX IO | inline `ean` (GTIN-8 allowed) | 15,731 | 98.6% | 11 min |
 | Sonda Delivery | ASP.NET HTML | image path + PDP JSON-LD | 11,363 | 97.9% | 19 min (+6 enrichment) |
 | Spani | VipCommerce | inline `codigo_barras` | 5,630 | 97.5% | 4 min |
 | Swift | VTEX | inline `ean` | 990 | 100% | 1 min |

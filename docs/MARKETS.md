@@ -228,6 +228,15 @@ Conventions: `CEP` = 8-digit ZIP; "inline" = barcode present in the listing;
   without regionId = not sold any more); rows without price are not offers and are skipped.
   ~7 min.
 
+## Casa Santa Luzia - `markets/santaluzia` (VTEX IO)
+
+* Catalog API on `www.santaluzia.com.br` (25 departments, 44 segments, ~15.8k products).
+* Single online store: regions returns no sellers for any CEP; catalog seller `1` ->
+  store_id `santaluzia`, national prices.
+* `items[0].ean` on ~95%. Imported goods carry genuine EAN-8 codes, so GTIN-8 is accepted
+  (89.8% valid without it, 95.3% with it). The host sometimes resets TLS handshakes;
+  request_with_retry absorbs it, pace 0.2 s. ~10 min. Added 2026-10-27.
+
 ## Sonda Delivery - `markets/sonda` (ASP.NET HTML)
 
 * Categories: `GET https://www.sondadelivery.com.br/delivery` -> `/delivery/categoria/<slug>` "Ver Todos".
